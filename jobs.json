@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-24T19:31:29.866Z",
+ "checkedAt": "2026-12-25T19:20:04.548Z",
  "method": "Public Greenhouse, Lever, and Ashby job-board APIs; titles matched forward[\\s-]*deploy|\\bFDE\\b|\\bFDSE\\b|special projects engineer|deployment strategist|ai deployment engineer|^deployed engineer\\b",
- "boardsChecked": 749,
+ "boardsChecked": 753,
  "companiesProbed": 840,
  "jobs": [
   {
@@ -15516,7 +15516,7 @@
    "url": "https://jobs.ashbyhq.com/savvy/90602fc4-1827-406c-beba-16cd602e8344",
    "location": "NYC Office",
    "remote": true,
-   "posted": "2026-12-23",
+   "posted": "2026-12-25",
    "department": "R&D",
    "compensation": "$170K – $225K • Offers Equity • Competitive Relocation Package"
   },
@@ -15528,7 +15528,7 @@
    "url": "https://jobs.ashbyhq.com/savvy/7315a9b5-177a-443b-8f25-af7660c25324",
    "location": "NYC Office",
    "remote": true,
-   "posted": "2026-12-23",
+   "posted": "2026-12-25",
    "department": "R&D",
    "compensation": "$235K – $265K • Offers Equity"
   },
@@ -19241,6 +19241,66 @@
    "compensation": ""
   },
   {
+   "company": "Workhelix",
+   "ats": "greenhouse",
+   "board": "workhelix",
+   "title": "Forward-Deployed Software Engineer",
+   "url": "https://job-boards.greenhouse.io/workhelix/jobs/5138818008",
+   "location": "Greater San Francisco Area",
+   "remote": false,
+   "posted": "2026-03-02",
+   "department": "",
+   "compensation": ""
+  },
+  {
+   "company": "Workhelix",
+   "ats": "greenhouse",
+   "board": "workhelix",
+   "title": "Forward-Deployed Strategist",
+   "url": "https://job-boards.greenhouse.io/workhelix/jobs/4605002008",
+   "location": "Greater San Francisco Area",
+   "remote": false,
+   "posted": "2025-03-27",
+   "department": "",
+   "compensation": ""
+  },
+  {
+   "company": "WPP",
+   "ats": "greenhouse",
+   "board": "wpp",
+   "title": "Junior FDE (London)",
+   "url": "https://job-boards.greenhouse.io/wpp/jobs/8959741002",
+   "location": "London",
+   "remote": false,
+   "posted": "2026-11-24",
+   "department": "",
+   "compensation": ""
+  },
+  {
+   "company": "WPP",
+   "ats": "greenhouse",
+   "board": "wpp",
+   "title": "Junior Forward Deployed Engineer (Agentic & Eco-System)",
+   "url": "https://job-boards.greenhouse.io/wpp/jobs/8788672002",
+   "location": "London",
+   "remote": false,
+   "posted": "2026-09-22",
+   "department": "",
+   "compensation": ""
+  },
+  {
+   "company": "WPP",
+   "ats": "greenhouse",
+   "board": "wpp",
+   "title": "Junior Forward Deployed Engineer (London)",
+   "url": "https://job-boards.greenhouse.io/wpp/jobs/8968355002",
+   "location": "London",
+   "remote": false,
+   "posted": "2026-12-02",
+   "department": "",
+   "compensation": ""
+  },
+  {
    "company": "Writer",
    "ats": "ashby",
    "board": "writer",
@@ -19431,6 +19491,18 @@
    "posted": "2026-06-08",
    "department": "Engineering",
    "compensation": "$160K – $210K • Offers Equity"
+  },
+  {
+   "company": "Zuora",
+   "ats": "greenhouse",
+   "board": "zuora",
+   "title": "Principal Forward Deployed Engineer",
+   "url": "https://boards.greenhouse.io/zuora/jobs/8281559?gh_jid=8281559",
+   "location": "Foster City, California, United States",
+   "remote": false,
+   "posted": "2026-10-28",
+   "department": "",
+   "compensation": ""
   }
  ]
 }
