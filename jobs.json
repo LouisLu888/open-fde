@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-27T18:29:22.189Z",
+ "checkedAt": "2026-12-28T23:23:28.055Z",
  "method": "Public Greenhouse, Lever, and Ashby job-board APIs; titles matched forward[\\s-]*deploy|\\bFDE\\b|\\bFDSE\\b|special projects engineer|deployment strategist|ai deployment engineer|^deployed engineer\\b",
- "boardsChecked": 749,
+ "boardsChecked": 748,
  "companiesProbed": 840,
  "jobs": [
   {
@@ -109,18 +109,6 @@
    "location": "Arlington, VA",
    "remote": false,
    "posted": "2026-09-21",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Accenture Federal Services",
-   "ats": "greenhouse",
-   "board": "accenturefederalservices",
-   "title": "Palantir Forward Deployed Engineer (Secret cleared)",
-   "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4723183006?gh_jid=4723183006",
-   "location": "Arlington, VA",
-   "remote": false,
-   "posted": "2026-10-20",
    "department": "",
    "compensation": ""
   },
@@ -1460,11 +1448,11 @@
    "company": "Avathon",
    "ats": "greenhouse",
    "board": "avathon",
-   "title": "Forward Deployed AI Engineer",
-   "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4678588005",
-   "location": "Pleasanton, California, United States",
+   "title": "Forward Deployed Design Lead, Mining",
+   "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767246005",
+   "location": "Elko, Nevada; Henderson, Nevada, United States",
    "remote": false,
-   "posted": "2026-03-27",
+   "posted": "2026-12-28",
    "department": "",
    "compensation": ""
   },
@@ -1472,31 +1460,7 @@
    "company": "Avathon",
    "ats": "greenhouse",
    "board": "avathon",
-   "title": "Forward Deployed AI Scientist",
-   "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4757047005",
-   "location": "Pleasanton, California, United States",
-   "remote": false,
-   "posted": "2026-11-19",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Avathon",
-   "ats": "greenhouse",
-   "board": "avathon",
-   "title": "Forward Deployed Design Lead — Asset Performance Management (FDE Product Manager)",
-   "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4737078005",
-   "location": "Austin, Texas, United States; Pleasanton, California, United States",
-   "remote": false,
-   "posted": "2026-09-23",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Avathon",
-   "ats": "greenhouse",
-   "board": "avathon",
-   "title": "Forward Deployed Design Lead — Planning, (FDE Product Manager)",
+   "title": "Forward Deployed Design Lead, Planning (FDE Product Manager)",
    "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4754350005",
    "location": "Pleasanton, California, United States",
    "remote": false,
@@ -1508,11 +1472,11 @@
    "company": "Avathon",
    "ats": "greenhouse",
    "board": "avathon",
-   "title": "Technical Architect - Forward Deployed Engineering",
-   "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4737087005",
-   "location": "Pleasanton, California, United States",
+   "title": "Technical Program Manager, Forward Deployed Engineering",
+   "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767245005",
+   "location": "Henderson, Nevada, United States",
    "remote": false,
-   "posted": "2026-09-23",
+   "posted": "2026-12-28",
    "department": "",
    "compensation": ""
   },
@@ -1587,6 +1551,30 @@
    "posted": "2026-10-12",
    "department": "Delivery & Enterprise Solutions",
    "compensation": "$210K – $260K • Offers Equity"
+  },
+  {
+   "company": "Axion",
+   "ats": "ashby",
+   "board": "axion",
+   "title": "Founding Manager, Forward Deployed Engineering",
+   "url": "https://jobs.ashbyhq.com/axion/09aeab39-0fa0-4b43-af57-63403579ee49",
+   "location": "New York, NY · San Francisco, CA",
+   "remote": true,
+   "posted": "2026-12-28",
+   "department": "Delivery & Enterprise Solutions",
+   "compensation": "$230K – $260K • Offers Equity"
+  },
+  {
+   "company": "Axion",
+   "ats": "ashby",
+   "board": "axion",
+   "title": "Founding Manager, Forward Deployed Engineering",
+   "url": "https://jobs.ashbyhq.com/axion/5c96ba22-021b-492d-aacb-3105a4910263",
+   "location": "Toronto, CAN",
+   "remote": false,
+   "posted": "2026-12-28",
+   "department": "Delivery & Enterprise Solutions",
+   "compensation": ""
   },
   {
    "company": "AZX",
@@ -1731,18 +1719,6 @@
    "posted": "2026-07-16",
    "department": "Technical",
    "compensation": "$100K – $300K • Offers Equity"
-  },
-  {
-   "company": "Bitmovin",
-   "ats": "greenhouse",
-   "board": "bitmovin",
-   "title": "Forward Deployed Engineer",
-   "url": "https://bitmovin.com/careers/8640623002?gh_jid=8640623002",
-   "location": "US - Remote",
-   "remote": true,
-   "posted": "2026-07-20",
-   "department": "",
-   "compensation": ""
   },
   {
    "company": "Bliro",
@@ -2636,6 +2612,18 @@
    "company": "Clarion",
    "ats": "ashby",
    "board": "clarion",
+   "title": "Deployment Strategist",
+   "url": "https://jobs.ashbyhq.com/clarion/7459d8af-c529-4487-819d-ed3867ec3ca1",
+   "location": "NYC Office",
+   "remote": false,
+   "posted": "2026-12-28",
+   "department": "Deployment",
+   "compensation": "$140K – $180K • Offers Equity"
+  },
+  {
+   "company": "Clarion",
+   "ats": "ashby",
+   "board": "clarion",
    "title": "Forward Deployed Engineer",
    "url": "https://jobs.ashbyhq.com/clarion/e9f595cd-0dc7-4d12-b612-87f018f4042b",
    "location": "NYC Office",
@@ -2645,13 +2633,25 @@
    "compensation": "$150K – $200K • Offers Equity"
   },
   {
+   "company": "Clarion",
+   "ats": "ashby",
+   "board": "clarion",
+   "title": "Senior Deployment Strategist",
+   "url": "https://jobs.ashbyhq.com/clarion/2ef360b8-fc3e-4897-b255-6073f2d7813a",
+   "location": "NYC Office",
+   "remote": false,
+   "posted": "2026-12-28",
+   "department": "Deployment",
+   "compensation": "$150K – $195K • Offers Equity"
+  },
+  {
    "company": "ClarityPay",
    "ats": "ashby",
    "board": "claritypay",
    "title": "Forward Deployed Engineer, AI",
    "url": "https://jobs.ashbyhq.com/claritypay/44202c9c-7a07-45d3-81dd-ca18fcb029d3",
    "location": "New York City",
-   "remote": true,
+   "remote": false,
    "posted": "2026-10-14",
    "department": "Operations",
    "compensation": "$145K – $195K • Offers Equity • Offers Bonus"
@@ -2817,10 +2817,10 @@
    "ats": "greenhouse",
    "board": "cloudflare",
    "title": "Senior Forward Deployed Engineer",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
    "location": "Hybrid",
    "remote": false,
-   "posted": "2026-11-13",
+   "posted": "2026-09-02",
    "department": "",
    "compensation": ""
   },
@@ -3327,18 +3327,6 @@
    "posted": "2026-12-14",
    "department": "Engineering",
    "compensation": "$150K – $190K • Offers Equity"
-  },
-  {
-   "company": "Commure",
-   "ats": "ashby",
-   "board": "commure",
-   "title": "Senior Forward Deployed Engineer",
-   "url": "https://jobs.ashbyhq.com/Commure/61965fb1-439b-4d66-9d75-ab7b0197b705",
-   "location": "Mountain View, CA · Phoenix, AZ · Austin, TX · Los Angeles, CA · Boston, MA · New York City, NY · San Francisco, CA",
-   "remote": true,
-   "posted": "2026-12-11",
-   "department": "Engineering",
-   "compensation": "$180K – $230K • Offers Equity"
   },
   {
    "company": "comstruct",
@@ -3897,10 +3885,10 @@
    "ats": "greenhouse",
    "board": "databricks",
    "title": "Deployment Strategist",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002",
    "location": "London, United Kingdom",
    "remote": false,
-   "posted": "2026-11-26",
+   "posted": "2026-12-15",
    "department": "",
    "compensation": ""
   },
@@ -4405,114 +4393,6 @@
    "location": "United States",
    "remote": false,
    "posted": "2026-08-14",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "board": "databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592908002",
-   "location": "Atlanta, Georgia",
-   "remote": false,
-   "posted": "2026-06-22",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "board": "databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592937002",
-   "location": "Boston, Massachusetts",
-   "remote": false,
-   "posted": "2026-06-22",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "board": "databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438791002",
-   "location": "Central - United States",
-   "remote": false,
-   "posted": "2026-06-22",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "board": "databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002",
-   "location": "Charlotte, North Carolina",
-   "remote": false,
-   "posted": "2026-06-22",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "board": "databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002",
-   "location": "Chicago, Illinois",
-   "remote": false,
-   "posted": "2026-06-22",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "board": "databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002",
-   "location": "Dallas, Texas",
-   "remote": false,
-   "posted": "2026-06-22",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "board": "databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
-   "location": "New York City, New York",
-   "remote": false,
-   "posted": "2026-06-22",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "board": "databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592939002",
-   "location": "Philadelphia, Pennsylvania",
-   "remote": false,
-   "posted": "2026-06-22",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "board": "databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592952002",
-   "location": "Washington, D.C.",
-   "remote": false,
-   "posted": "2026-06-22",
    "department": "",
    "compensation": ""
   },
@@ -7004,18 +6884,6 @@
    "company": "H Company",
    "ats": "ashby",
    "board": "hcompany",
-   "title": "Forward Deployed Engineer - London",
-   "url": "https://jobs.ashbyhq.com/hcompany/c5152166-fe4a-4b26-876d-c5ba9de4fe81",
-   "location": "Hybrid London",
-   "remote": true,
-   "posted": "2026-12-23",
-   "department": "Deployment",
-   "compensation": ""
-  },
-  {
-   "company": "H Company",
-   "ats": "ashby",
-   "board": "hcompany",
    "title": "Founding Forward Deployed Engineer - US",
    "url": "https://jobs.ashbyhq.com/hcompany/d9f3664c-b83d-4d13-af2b-3e048157e42f",
    "location": "Hybrid Austin",
@@ -7508,18 +7376,6 @@
    "company": "Harness",
    "ats": "greenhouse",
    "board": "harnessinc",
-   "title": "Deployment Strategist",
-   "url": "https://www.harness.io/company/jobs/apply?gh_jid=5324666007&gh_jid=5324666007",
-   "location": "U.S. (Remote)",
-   "remote": true,
-   "posted": "2026-12-23",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "Harness",
-   "ats": "greenhouse",
-   "board": "harnessinc",
    "title": "Forward Deployed Engineer",
    "url": "https://www.harness.io/company/jobs/apply?gh_jid=5328232007&gh_jid=5328232007",
    "location": "Paris, Paris, France",
@@ -7549,6 +7405,18 @@
    "location": "Chicago, Illinois, United States; New York, New York, United States; San Francisco, California, United States",
    "remote": false,
    "posted": "2026-09-25",
+   "department": "",
+   "compensation": ""
+  },
+  {
+   "company": "Harness",
+   "ats": "greenhouse",
+   "board": "harnessinc",
+   "title": "Forward Deployed Engineer (Implementation Engineering)",
+   "url": "https://www.harness.io/company/jobs/apply?gh_jid=5338764007&gh_jid=5338764007",
+   "location": "Indianapolis, Indiana, United States; Ohio, United States",
+   "remote": false,
+   "posted": "2026-12-28",
    "department": "",
    "compensation": ""
   },
@@ -8856,7 +8724,7 @@
    "url": "https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522",
    "location": "San Francisco, CA",
    "remote": false,
-   "posted": "2026-10-07",
+   "posted": "2026-12-28",
    "department": "Deployed Engineering",
    "compensation": "$160K – $185K • Offers Equity • Offers Commission"
   },
@@ -9219,18 +9087,6 @@
    "posted": "2026-03-17",
    "department": "COGS",
    "compensation": "$180K – $320K • Offers Equity"
-  },
-  {
-   "company": "Loadsmart",
-   "ats": "lever",
-   "board": "loadsmart",
-   "title": "Forward Deployed Engineer",
-   "url": "https://jobs.lever.co/loadsmart/152abf3a-d8b3-4289-b746-3c16dbabc703",
-   "location": "Chicago",
-   "remote": false,
-   "posted": "2026-08-21",
-   "department": "Engineering",
-   "compensation": ""
   },
   {
    "company": "Lorikeet",
@@ -10115,7 +9971,7 @@
    "title": "Forward Deployed Engineer MLE",
    "url": "https://jobs.ashbyhq.com/mistral.ai/a993bc42-b443-48f5-ae58-f949a751a728",
    "location": "Paris",
-   "remote": false,
+   "remote": true,
    "posted": "2026-12-01",
    "department": "Solutions",
    "compensation": ""
@@ -10199,7 +10055,7 @@
    "title": "Senior Forward Deployed Engineer MLE",
    "url": "https://jobs.ashbyhq.com/mistral.ai/8d8bfa51-122a-4a7a-bff0-197726ecfb7d",
    "location": "Paris",
-   "remote": false,
+   "remote": true,
    "posted": "2026-12-01",
    "department": "Solutions",
    "compensation": ""
@@ -10333,18 +10189,6 @@
    "location": "Toronto",
    "remote": false,
    "posted": "2026-09-16",
-   "department": "",
-   "compensation": ""
-  },
-  {
-   "company": "MongoDB",
-   "ats": "greenhouse",
-   "board": "mongodb",
-   "title": "Senior Forward Deployment Engineer",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8304146",
-   "location": "Austin; Boston; Dallas; Denver; Houston; Los Angeles; Nashville; New York City; Palo Alto; Philadelphia; San Francisco; Seattle; United States",
-   "remote": false,
-   "posted": "2026-10-22",
    "department": "",
    "compensation": ""
   },
@@ -10779,18 +10623,6 @@
    "posted": "2026-10-15",
    "department": "Forward Deployed Engineering",
    "compensation": "$125K – $200K • Offers Bonus"
-  },
-  {
-   "company": "Neuron7",
-   "ats": "lever",
-   "board": "neuron7",
-   "title": "Senior Forward Deployment Engineer (FDE) (AI/ML | Python) | 6+ Years | Bangalore",
-   "url": "https://jobs.lever.co/neuron7/3c8a38fe-00bf-43cd-9622-1b9e4824775f",
-   "location": "Bengaluru",
-   "remote": false,
-   "posted": "2026-06-25",
-   "department": "Back-End",
-   "compensation": ""
   },
   {
    "company": "Nevis Wealth",
@@ -11318,18 +11150,6 @@
    "remote": false,
    "posted": "2026-08-14",
    "department": "Engineering",
-   "compensation": ""
-  },
-  {
-   "company": "Omakase Robotics",
-   "ats": "greenhouse",
-   "board": "omakaserobotics",
-   "title": "Forward Deployed Engineer (FDE)",
-   "url": "https://job-boards.greenhouse.io/omakaserobotics/jobs/6101309004",
-   "location": "Japan",
-   "remote": false,
-   "posted": "2026-06-25",
-   "department": "",
    "compensation": ""
   },
   {
@@ -15086,7 +14906,7 @@
    "remote": false,
    "posted": "2025-09-26",
    "department": "Growth",
-   "compensation": "$180K – $200K • Offers Equity"
+   "compensation": "$170K – $190K • Offers Equity • Offers Commission"
   },
   {
    "company": "Rox",
@@ -15098,7 +14918,7 @@
    "remote": true,
    "posted": "2026-11-12",
    "department": "Growth",
-   "compensation": "$180K – $200K • Offers Equity"
+   "compensation": "$170K – $190K • Offers Equity • Offers Commission"
   },
   {
    "company": "Rubie",
@@ -15867,6 +15687,18 @@
    "posted": "2026-05-14",
    "department": "Engineering",
    "compensation": "$100K – $300K • Offers Equity • Offers Bonus"
+  },
+  {
+   "company": "Sieve",
+   "ats": "ashby",
+   "board": "sieve",
+   "title": "Forward Deployed Engineer, Product",
+   "url": "https://jobs.ashbyhq.com/sieve/80a46099-0d60-4d55-b799-6f64508a553f",
+   "location": "San Francisco",
+   "remote": false,
+   "posted": "2026-12-28",
+   "department": "Engineering",
+   "compensation": ""
   },
   {
    "company": "Sift",
@@ -17498,7 +17330,7 @@
    "remote": false,
    "posted": "2026-11-23",
    "department": "Engineering",
-   "compensation": "$180K – $480K • Offers Equity"
+   "compensation": ""
   },
   {
    "company": "Titan AI",
@@ -19089,18 +18921,6 @@
    "ats": "ashby",
    "board": "wonderful",
    "title": "Forward Deployed Engineer",
-   "url": "https://jobs.ashbyhq.com/wonderful/eac0e278-210a-4358-89df-18e948f188be",
-   "location": "Romania",
-   "remote": false,
-   "posted": "2026-01-29",
-   "department": "S&M",
-   "compensation": ""
-  },
-  {
-   "company": "Wonderful",
-   "ats": "ashby",
-   "board": "wonderful",
-   "title": "Forward Deployed Engineer",
    "url": "https://jobs.ashbyhq.com/wonderful/c5e8ed82-7f00-48c8-92c0-815f715f8c31",
    "location": "Saudi Arabia",
    "remote": false,
@@ -19229,14 +19049,26 @@
    "compensation": ""
   },
   {
-   "company": "Wonderschool",
+   "company": "Workhelix",
    "ats": "greenhouse",
-   "board": "wonderschool",
-   "title": "Forward Deployed Engineer – Applied AI",
-   "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8036581003",
-   "location": "Gallup, New Mexico, United States; Michigan, United States; Missouri, United States; San Francisco; West Virginia, United States",
+   "board": "workhelix",
+   "title": "Forward-Deployed Software Engineer",
+   "url": "https://job-boards.greenhouse.io/workhelix/jobs/5138818008",
+   "location": "Greater San Francisco Area",
    "remote": false,
-   "posted": "2026-10-17",
+   "posted": "2026-03-02",
+   "department": "",
+   "compensation": ""
+  },
+  {
+   "company": "Workhelix",
+   "ats": "greenhouse",
+   "board": "workhelix",
+   "title": "Forward-Deployed Strategist",
+   "url": "https://job-boards.greenhouse.io/workhelix/jobs/4605002008",
+   "location": "Greater San Francisco Area",
+   "remote": false,
+   "posted": "2025-03-27",
    "department": "",
    "compensation": ""
   },
